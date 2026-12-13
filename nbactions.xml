@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Ánh xạ thao tác Run và Debug trên Apache NetBeans sang spring-boot:run -->
+<actions>
+    <action>
+        <actionName>run</actionName>
+        <goals>
+            <goal>spring-boot:run</goal>
+        </goals>
+    </action>
+    <action>
+        <actionName>debug</actionName>
+        <goals>
+            <goal>spring-boot:run</goal>
+        </goals>
+    </action>
+</actions>

@@ -1,0 +1,19 @@
+# Thư mục build Maven (không đẩy file .class và .jar lên Git)
+target/
+
+# Nhật ký và biến môi trường cục bộ
+*.log
+.env
+set-env.ps1
+*.local.properties
+
+# Cấu hình IDE cá nhân
+.idea/
+.vscode/
+nbproject/private/
+*.iml
+.DS_Store
+
+# Tệp dữ liệu nhạy cảm tuyệt đối không commit lên GitHub
+BackupCode.txt
+*.svault

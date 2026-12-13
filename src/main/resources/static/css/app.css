@@ -1,0 +1,79 @@
+/* ==========================================================================
+ * SecureVault - Bảng định kiểu tùy biến kết hợp với Bootstrap 5.3.3
+ * Tác giả: Đoàn Ngọc Dinh - B23DTCN117
+ * ========================================================================== */
+
+:root {
+    --ink: #172033;
+    --muted: #6b7280;
+    --line: #e8edf4;
+}
+
+body {
+    background: #f4f7fb;
+    color: var(--ink);
+    font-family: Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+.navbar-brand {
+    font-weight: 800;
+    letter-spacing: 0.2px;
+}
+
+/* Khối nội dung chính và thẻ chỉ số thống kê */
+.panel,
+.metric {
+    background: #ffffff;
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    box-shadow: 0 8px 28px rgba(18, 38, 63, 0.045);
+}
+
+.metric {
+    padding: 20px;
+    height: 100%;
+}
+
+/* Thẻ điều hướng nhanh tới các công cụ bảo mật trên Dashboard */
+.feature-link {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    text-decoration: none;
+    color: var(--ink);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 16px;
+    height: 100%;
+    transition: 0.15s ease;
+}
+
+.feature-link:hover {
+    border-color: #9bb8ff;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(30, 64, 175, 0.08);
+}
+
+.feature-link span {
+    font-size: 25px;
+}
+
+.feature-link small {
+    color: var(--muted);
+}
+
+/* Ô hiển thị mật khẩu bị che trong bảng danh sách Vault */
+.password-cell {
+    font-family: ui-monospace, monospace;
+    letter-spacing: 0.08em;
+    color: #64748b;
+}
+
+.table > :not(caption) > * > * {
+    padding: 14px 12px;
+}
+
+.progress {
+    background: #e9eef5;
+    border-radius: 20px;
+}

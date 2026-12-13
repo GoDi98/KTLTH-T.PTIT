@@ -1,0 +1,13 @@
+# Mẫu thiết lập biến môi trường trên Windows PowerShell.
+# Sao chép file này thành "set-env.ps1" (đã được .gitignore loại trừ khỏi Git),
+# điền giá trị thực tế trên máy bạn và chạy: . .\set-env.ps1
+
+$env:DB_URL = "jdbc:sqlserver://localhost:1433;databaseName=PasswordManager;encrypt=true;trustServerCertificate=true"
+$env:DB_USERNAME = "passwordmanager_app"
+$env:DB_PASSWORD = "YOUR_SQL_SERVER_PASSWORD"
+
+# Nếu cài mới hoàn toàn, có thể sinh khóa 32 byte Base64 bằng lệnh:
+# $b = New-Object byte[] 32; [System.Security.Cryptography.RandomNumberGenerator]::Create().GetBytes($b); [Convert]::ToBase64String($b)
+# Nếu đang dùng lại dữ liệu Vault cũ, hãy giữ nguyên khóa đã dùng để mã hóa trước đó.
+$env:APP_CRYPTO_MASTER_KEY = "YOUR_BASE64_ENCODED_32_BYTE_AES_KEY"
+$env:SERVER_PORT = "8080"
