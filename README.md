@@ -4,7 +4,7 @@
 
 | Thông tin | Chi tiết |
 | :--- | :--- |
-| **Sinh viên thực hiện** | Đoàn Ngọc Dinh (Dự án cá nhân 100%) |
+| **Sinh viên thực hiện** | Đoàn Ngọc Dinh |
 | **Mã sinh viên** | B23DTCN117 |
 | **Lớp** | D23TXCN-04B |
 | **Giảng viên hướng dẫn** | Nguyễn Hoàng Anh |
